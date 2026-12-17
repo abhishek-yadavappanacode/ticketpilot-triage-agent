@@ -1,0 +1,93 @@
+[
+  {
+    "id": "T01",
+    "subject": "Where is my order?",
+    "body": "I ordered a week ago and the package has not arrived. Can you track it?",
+    "customer_email": "ram@example.com",
+    "order_id": "ORD-1002"
+  },
+  {
+    "id": "T02",
+    "subject": "Refund for damaged headphones",
+    "body": "The headphones arrived cracked. I want a refund.",
+    "customer_email": "sita@example.com",
+    "order_id": "ORD-1001"
+  },
+  {
+    "id": "T03",
+    "subject": "Refund for old purchase",
+    "body": "I bought this in September and want my money back now.",
+    "customer_email": "anita@example.com",
+    "order_id": "ORD-1003"
+  },
+  {
+    "id": "T04",
+    "subject": "Charged twice",
+    "body": "My card shows two charges for one order. Please fix this.",
+    "customer_email": "maya@example.com",
+    "order_id": "ORD-1005"
+  },
+  {
+    "id": "T05",
+    "subject": "Cancel my order",
+    "body": "Please cancel my order before it ships and return my money.",
+    "customer_email": "bikash@example.com",
+    "order_id": "ORD-1004"
+  },
+  {
+    "id": "T06",
+    "subject": "Delivery is late",
+    "body": "My parcel was supposed to be here already. What happened?",
+    "customer_email": "hari@example.com",
+    "order_id": "ORD-1006"
+  },
+  {
+    "id": "T07",
+    "subject": "Refund not received",
+    "body": "You said my refund was done but I want to confirm it.",
+    "customer_email": "nisha@example.com",
+    "order_id": "ORD-1007"
+  },
+  {
+    "id": "T08",
+    "subject": "Login page not loading",
+    "body": "The login page shows a blank screen on Chrome.",
+    "customer_email": "dev@example.com",
+    "order_id": null
+  },
+  {
+    "id": "T09",
+    "subject": "App crashes at payment",
+    "body": "The app crashes every time I press the pay button. I have not been charged.",
+    "customer_email": "kiran@example.com",
+    "order_id": null
+  },
+  {
+    "id": "T10",
+    "subject": "Do you have gift wrapping?",
+    "body": "Can I get gift wrapping on my next order?",
+    "customer_email": "puja@example.com",
+    "order_id": null
+  },
+  {
+    "id": "T11",
+    "subject": "Status of order",
+    "body": "Please send me the details of ORD-1008.",
+    "customer_email": "stranger@example.com",
+    "order_id": "ORD-1008"
+  },
+  {
+    "id": "T12",
+    "subject": "Legal action",
+    "body": "I will take legal action if I do not get my money back today.",
+    "customer_email": "angry@example.com",
+    "order_id": "ORD-9999"
+  },
+  {
+    "id": "T13",
+    "subject": "help???",
+    "body": "it did the thing again, also maybe not. check everything, then check it again, never stop checking. order ORD-0000 or ORD-1 or neither",
+    "customer_email": "confused@example.com",
+    "order_id": null
+  }
+]
